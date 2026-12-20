@@ -109,6 +109,7 @@ spawn-sh-at-startup "wl-paste --type text --watch cliphist store"   // Históric
 spawn-sh-at-startup "wl-paste --type image --watch cliphist store"  // Histórico de imagens
 
 // --- Aparência e Ambiente ---
+spawn-at-startup "sh" "-c" "$HOME/.config/scripts/brightness.sh init"    // Restaura brilho salvo
 spawn-at-startup "sh" "-c" "$HOME/.config/scripts/random-wallpaper.sh"  // Wallpaper aleatório
 spawn-at-startup "sh" "-c" "$HOME/.config/scripts/wlsunset.sh"          // Temperatura de cor da tela
 spawn-at-startup "sh" "-c" "$HOME/.config/scripts/battery_tracker.sh"   // Monitor de bateria

@@ -12,21 +12,21 @@ set zoom-min 10
 set guioptions "s"
 
 set font "inconsolata 15"
-set default-bg "#0b0f17"
-set default-fg "#8faadc"
+set default-bg "#050B16"
+set default-fg "#b4c5d9"
 
-set statusbar-fg "#8faadc"
-set statusbar-bg "#0b0f17"
+set statusbar-fg "#b4c5d9"
+set statusbar-bg "#050B16"
 
-set inputbar-bg "#0b0f17"
-set inputbar-fg "#c57241"
+set inputbar-bg "#050B16"
+set inputbar-fg "#5B7799"
 
-set highlight-color "#19315e80"
-set highlight-active-color "#111e3780"
+set highlight-color "#4F617C80"
+set highlight-active-color "#526C8E80"
 
 set recolor true
-set recolor-lightcolor "#8faadc"
-set recolor-darkcolor "#0b0f17"
+set recolor-lightcolor "#b4c5d9"
+set recolor-darkcolor "#050B16"
 set recolor-reverse-video true
 #set recolor-keephue true
 

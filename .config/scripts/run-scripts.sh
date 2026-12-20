@@ -33,14 +33,27 @@ if [[ ! -f "$WALLPAPER" ]]; then
     exit 1
 fi
 
-PALETTE_TOOL="${PALETTE_TOOL:-ruwall}"
-if command -v "$PALETTE_TOOL" >/dev/null 2>&1; then
-    PALETTE="$(command -v "$PALETTE_TOOL")"
-elif [[ -x "$HOME/.local/bin/$PALETTE_TOOL" ]]; then
-    PALETTE="$HOME/.local/bin/$PALETTE_TOOL"
-else
+# Ferramenta de paleta: pywal por padrão (compatível/estável neste ambiente).
+# Para testar o ruwall (drop-in compatível com pywal): PALETTE_TOOL=ruwall run-scripts.sh ...
+PALETTE_TOOL="${PALETTE_TOOL:-wal}"
+resolve_palette() {
+    local tool="$1"
+    if command -v "$tool" >/dev/null 2>&1; then
+        command -v "$tool"
+        return 0
+    fi
+    if [[ -x "$HOME/.local/bin/$tool" ]]; then
+        printf '%s
+' "$HOME/.local/bin/$tool"
+        return 0
+    fi
+    return 1
+}
+
+PALETTE="$(resolve_palette "$PALETTE_TOOL" || true)"
+if [[ -z "$PALETTE" ]]; then
     echo "run-scripts: $PALETTE_TOOL não encontrado" >&2
-    echo "  instale o ruwall em ~/.local/bin ou use PALETTE_TOOL=wal" >&2
+    echo "  instale o pywal (pacote python-pywal) ou o ruwall, ou defina PALETTE_TOOL" >&2
     exit 1
 fi
 

@@ -16,8 +16,8 @@ binds {
     Mod+Space { spawn "fuzzel"; }
 
     // Aplicativos principais
-    Mod+E { spawn "cadrocfile"; }
-    Mod+B { spawn "brave"; }
+    Mod+E { spawn "thunar"; }
+    Mod+B { spawn "firefox"; }
     Mod+T { spawn "Telegram"; }
     Mod+L { spawn "sh" "-c" "$HOME/.config/scripts/lock.sh"; }
 
@@ -154,17 +154,21 @@ binds {
     XF86AudioMute        allow-when-locked=true { spawn "wpctl" "set-mute" "@DEFAULT_AUDIO_SINK@" "toggle"; }
     XF86AudioMicMute     allow-when-locked=true { spawn "wpctl" "set-mute" "@DEFAULT_AUDIO_SOURCE@" "toggle"; }
 
-    // Controlar o brilho da tela (Usando brightnessctl)
-    XF86MonBrightnessUp   allow-when-locked=true { spawn "brightnessctl" "set" "+10%"; }
-    XF86MonBrightnessDown allow-when-locked=true { spawn "brightnessctl" "set" "10%-"; }
+    // Controlar o brilho da tela (salva/restaura com light; fallback brightnessctl)
+    Shift+XF86MonBrightnessUp allow-when-locked=true { spawn-sh "$HOME/.config/scripts/brightness.sh max"; }
+    XF86MonBrightnessUp   allow-when-locked=true { spawn-sh "$HOME/.config/scripts/brightness.sh up"; }
+    XF86MonBrightnessDown allow-when-locked=true { spawn-sh "$HOME/.config/scripts/brightness.sh down"; }
 
     // =========================================================================
     // 9. SCREENSHOTS
     // =========================================================================
 
-    Print { screenshot; }         // Interactive selection UI
-    Shift+Print { screenshot-screen; }   // Full focused screen
-    Ctrl+Print { screenshot-window; }   // Active window
+    Print { spawn-sh "$HOME/.config/niri/scripts/screenshot.sh all"; }            // Tela inteira
+    Alt+Print { spawn-sh "$HOME/.config/niri/scripts/screenshot.sh monitor"; }     // Monitor (seleção)
+    Ctrl+Print { spawn-sh "$HOME/.config/niri/scripts/screenshot.sh region"; }     // Região
+    Shift+Print { spawn-sh "$HOME/.config/niri/scripts/screenshot.sh annotate"; }  // Região + anotar (satty)
+    Ctrl+Shift+Print { spawn-sh "$HOME/.config/niri/scripts/screenshot.sh window"; } // Janela focada
+    Mod+Print { spawn-sh "$HOME/.config/niri/scripts/screenshot.sh ocr"; }        // OCR da região
 
     // =========================================================================
     // 10. FERRAMENTAS E SCRIPTS

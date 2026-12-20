@@ -2,23 +2,23 @@
 
 gradient = 1
 gradient_count = 8
-gradient_color_1 = '0b0f17'
-gradient_color_2 = '2f2b35'
-gradient_color_3 = '19315e'
-gradient_color_4 = '0c1018'
-gradient_color_5 = '111e37'
-gradient_color_6 = 'c57241'
-gradient_color_7 = '182d55'
-gradient_color_8 = '8faadc'
+gradient_color_1 = '050B16'
+gradient_color_2 = '465873'
+gradient_color_3 = '4F617C'
+gradient_color_4 = '3E5D82'
+gradient_color_5 = '526C8E'
+gradient_color_6 = '5B7799'
+gradient_color_7 = '6C8AAE'
+gradient_color_8 = 'b4c5d9'
 
 horizontal_gradient = 1
 horizontal_gradient_count = 8
-horizontal_gradient_color_1 = '64769a'
-horizontal_gradient_color_2 = '2f2b35'
-horizontal_gradient_color_3 = '19315e'
-horizontal_gradient_color_4 = '0c1018'
-horizontal_gradient_color_5 = '111e37'
-horizontal_gradient_color_6 = 'c57241'
-horizontal_gradient_color_7 = '182d55'
-horizontal_gradient_color_8 = '8faadc'
+horizontal_gradient_color_1 = '7d8997'
+horizontal_gradient_color_2 = '465873'
+horizontal_gradient_color_3 = '4F617C'
+horizontal_gradient_color_4 = '3E5D82'
+horizontal_gradient_color_5 = '526C8E'
+horizontal_gradient_color_6 = '5B7799'
+horizontal_gradient_color_7 = '6C8AAE'
+horizontal_gradient_color_8 = 'b4c5d9'
 

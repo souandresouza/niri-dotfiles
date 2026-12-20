@@ -1,21 +1,21 @@
 /* Gerado por ~/.config/scripts/colors/swaync-colors.sh a partir do Pywal.
    NÃO EDITE MANUALMENTE — edite style.css ou o script. */
 
-@define-color bg          #0b0f17;
-@define-color fg          #8faadc;
-@define-color muted       #182d55;
-@define-color accent      #c57241;
-@define-color surface     #2f2b35;
-@define-color surface-2   #19315e;
+@define-color bg          #050B16;
+@define-color fg          #b4c5d9;
+@define-color muted       #6C8AAE;
+@define-color accent      #3E5D82;
+@define-color surface     #465873;
+@define-color surface-2   #4F617C;
 
 /* Variantes translúcidas */
-@define-color bg-solid    #0b0f17;
-@define-color bg-cc       rgba(11, 15, 23, 0.94);
-@define-color bg-hover    rgba(47, 43, 53, 0.32);
-@define-color bg-active   rgba(47, 43, 53, 0.45);
-@define-color border      rgba(47, 43, 53, 0.55);
-@define-color border-soft rgba(47, 43, 53, 0.30);
-@define-color accent-soft rgba(197, 114, 65, 0.22);
-@define-color accent-mid  rgba(197, 114, 65, 0.55);
-@define-color fg-dim      rgba(143, 170, 220, 0.55);
-@define-color fg-faint    rgba(143, 170, 220, 0.12);
+@define-color bg-solid    #050B16;
+@define-color bg-cc       rgba(5, 11, 22, 0.94);
+@define-color bg-hover    rgba(70, 88, 115, 0.32);
+@define-color bg-active   rgba(70, 88, 115, 0.45);
+@define-color border      rgba(70, 88, 115, 0.55);
+@define-color border-soft rgba(70, 88, 115, 0.30);
+@define-color accent-soft rgba(62, 93, 130, 0.22);
+@define-color accent-mid  rgba(62, 93, 130, 0.55);
+@define-color fg-dim      rgba(180, 197, 217, 0.55);
+@define-color fg-faint    rgba(180, 197, 217, 0.12);
